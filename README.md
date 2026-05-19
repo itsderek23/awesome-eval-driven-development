@@ -10,6 +10,7 @@ It's Test Driven Development (TDD) for LLM-backed apps.
 
 | Name | Description|
 | --- | --- |
+ [agenttrace](https://github.com/luoyuctl/agenttrace) | Local-first TUI and CLI for evaluating AI coding agent sessions with cost, token, latency, and health regression gates |
  [Auto Evaluator](https://github.com/rlancemartin/auto-evaluator) | Evaluation tool for LLM QA chains |
  [DeepEval](https://github.com/confident-ai/deepeval) | Evaluation and Unit Testing for LLMs |
  [Evals](https://github.com/openai/evals) | A framework for evaluating LLMs and LLM systems |
