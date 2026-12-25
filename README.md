@@ -23,6 +23,7 @@ It's Test Driven Development (TDD) for LLM-backed apps.
 | --- | --- | --- | --- |
 | [Freeplay](https://freeplay.ai/) | SaaS | Private Beta | No |
 | [Patronus AI](https://www.patronus.ai/) | SaaS | Released | No |
+| [NeoMundi](https://neomundi.io/) | SaaS with Apache-2.0 Python client | Released | Yes, 500 trial observations |
 
 ## References
 
